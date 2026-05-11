@@ -1,0 +1,18 @@
+# Имя app должно быть уникальным в Fly.io. Если занято — fly launch предложит изменить.
+app = "capper-bot"
+primary_region = "fra"
+
+[build]
+
+[env]
+  DATABASE_URL = "sqlite+aiosqlite:////data/capper_bot.db"
+
+[[mounts]]
+  source = "capper_data"
+  destination = "/data"
+
+[[vm]]
+  size = "shared-cpu-1x"
+  memory = "256mb"
+  cpu_kind = "shared"
+  cpus = 1

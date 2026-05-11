@@ -1,0 +1,16 @@
+venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+.env
+.git/
+.gitignore
+*.db
+*.sqlite
+*.sqlite3
+.vscode/
+.idea/
+*.log
+diagnose_*.py
+README.md
